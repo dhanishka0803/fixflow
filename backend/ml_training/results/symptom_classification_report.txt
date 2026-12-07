@@ -1,0 +1,14 @@
+                 precision    recall  f1-score   support
+
+   not_draining       0.91      1.00      0.95        10
+   not_spinning       1.00      0.80      0.89        10
+     loud_noise       1.00      1.00      1.00        10
+     water_leak       0.91      1.00      0.95        10
+   not_starting       1.00      1.00      1.00        10
+    not_filling       1.00      1.00      1.00        10
+door_lock_issue       1.00      1.00      1.00        10
+      vibration       1.00      1.00      1.00        10
+
+       accuracy                           0.97        80
+      macro avg       0.98      0.97      0.97        80
+   weighted avg       0.98      0.97      0.97        80

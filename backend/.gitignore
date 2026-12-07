@@ -1,0 +1,10 @@
+.env
+.venv/
+__pycache__/
+.pytest_cache/
+*.py[cod]
+*.db
+uploads/*
+!uploads/.gitkeep
+ml_training/data/images/*/*
+!ml_training/data/images/*/.gitkeep

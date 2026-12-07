@@ -1,0 +1,5 @@
+{
+  "accuracy": 0.975,
+  "train_rows": 320,
+  "test_rows": 80
+}

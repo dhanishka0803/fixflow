@@ -1,0 +1,47 @@
+{
+  "states": [
+    {
+      "name": "Tamil Nadu",
+      "districts": [
+        {"name": "Ariyalur", "latitude": 11.1401, "longitude": 79.0786, "towns": [{"name": "Ariyalur", "latitude": 11.1401, "longitude": 79.0786}]},
+        {"name": "Chengalpattu", "latitude": 12.6921, "longitude": 79.9760, "towns": [{"name": "Chengalpattu", "latitude": 12.6921, "longitude": 79.9760}, {"name": "Tambaram", "latitude": 12.9249, "longitude": 80.1000}]},
+        {"name": "Chennai", "latitude": 13.0827, "longitude": 80.2707, "towns": [{"name": "Chennai", "latitude": 13.0827, "longitude": 80.2707}]},
+        {"name": "Coimbatore", "latitude": 11.0168, "longitude": 76.9558, "towns": [{"name": "Coimbatore", "latitude": 11.0168, "longitude": 76.9558}, {"name": "Pollachi", "latitude": 10.6582, "longitude": 77.0085}]},
+        {"name": "Cuddalore", "latitude": 11.7480, "longitude": 79.7714, "towns": [{"name": "Cuddalore", "latitude": 11.7480, "longitude": 79.7714}, {"name": "Chidambaram", "latitude": 11.3993, "longitude": 79.6914}]},
+        {"name": "Dharmapuri", "latitude": 12.1277, "longitude": 78.1579, "towns": [{"name": "Dharmapuri", "latitude": 12.1277, "longitude": 78.1579}]},
+        {"name": "Dindigul", "latitude": 10.3673, "longitude": 77.9803, "towns": [{"name": "Dindigul", "latitude": 10.3673, "longitude": 77.9803}, {"name": "Palani", "latitude": 10.4503, "longitude": 77.5209}]},
+        {"name": "Erode", "latitude": 11.3410, "longitude": 77.7172, "towns": [{"name": "Erode", "latitude": 11.3410, "longitude": 77.7172}]},
+        {"name": "Kallakurichi", "latitude": 11.7401, "longitude": 78.9597, "towns": [{"name": "Kallakurichi", "latitude": 11.7401, "longitude": 78.9597}]},
+        {"name": "Kancheepuram", "latitude": 12.8185, "longitude": 79.6947, "towns": [{"name": "Kancheepuram", "latitude": 12.8185, "longitude": 79.6947}]},
+        {"name": "Kanniyakumari", "latitude": 8.0883, "longitude": 77.5385, "towns": [{"name": "Nagercoil", "latitude": 8.1833, "longitude": 77.4119}, {"name": "Kanniyakumari", "latitude": 8.0883, "longitude": 77.5385}]},
+        {"name": "Karur", "latitude": 10.9601, "longitude": 78.0766, "towns": [{"name": "Karur", "latitude": 10.9601, "longitude": 78.0766}]},
+        {"name": "Krishnagiri", "latitude": 12.5186, "longitude": 78.2137, "towns": [{"name": "Krishnagiri", "latitude": 12.5186, "longitude": 78.2137}, {"name": "Hosur", "latitude": 12.7409, "longitude": 77.8253}]},
+        {"name": "Madurai", "latitude": 9.9252, "longitude": 78.1198, "towns": [{"name": "Madurai", "latitude": 9.9252, "longitude": 78.1198}]},
+        {"name": "Mayiladuthurai", "latitude": 11.1035, "longitude": 79.6550, "towns": [{"name": "Mayiladuthurai", "latitude": 11.1035, "longitude": 79.6550}]},
+        {"name": "Nagapattinam", "latitude": 10.7672, "longitude": 79.8449, "towns": [{"name": "Nagapattinam", "latitude": 10.7672, "longitude": 79.8449}]},
+        {"name": "Namakkal", "latitude": 11.2189, "longitude": 78.1674, "towns": [{"name": "Namakkal", "latitude": 11.2189, "longitude": 78.1674}, {"name": "Tiruchengode", "latitude": 11.3802, "longitude": 77.8944}]},
+        {"name": "Nilgiris", "latitude": 11.4102, "longitude": 76.6950, "towns": [{"name": "Ooty", "latitude": 11.4102, "longitude": 76.6950}, {"name": "Coonoor", "latitude": 11.3530, "longitude": 76.7959}]},
+        {"name": "Perambalur", "latitude": 11.2342, "longitude": 78.8807, "towns": [{"name": "Perambalur", "latitude": 11.2342, "longitude": 78.8807}]},
+        {"name": "Pudukkottai", "latitude": 10.3797, "longitude": 78.8208, "towns": [{"name": "Pudukkottai", "latitude": 10.3797, "longitude": 78.8208}]},
+        {"name": "Ramanathapuram", "latitude": 9.3639, "longitude": 78.8395, "towns": [{"name": "Ramanathapuram", "latitude": 9.3639, "longitude": 78.8395}, {"name": "Rameswaram", "latitude": 9.2881, "longitude": 79.3129}]},
+        {"name": "Ranipet", "latitude": 12.9247, "longitude": 79.3333, "towns": [{"name": "Ranipet", "latitude": 12.9247, "longitude": 79.3333}, {"name": "Arcot", "latitude": 12.9057, "longitude": 79.3185}]},
+        {"name": "Salem", "latitude": 11.6643, "longitude": 78.1460, "towns": [{"name": "Salem", "latitude": 11.6643, "longitude": 78.1460}]},
+        {"name": "Sivaganga", "latitude": 9.8433, "longitude": 78.4809, "towns": [{"name": "Sivaganga", "latitude": 9.8433, "longitude": 78.4809}, {"name": "Karaikudi", "latitude": 10.0731, "longitude": 78.7732}]},
+        {"name": "Tenkasi", "latitude": 8.9590, "longitude": 77.3152, "towns": [{"name": "Tenkasi", "latitude": 8.9590, "longitude": 77.3152}]},
+        {"name": "Thanjavur", "latitude": 10.7870, "longitude": 79.1378, "towns": [{"name": "Thanjavur", "latitude": 10.7870, "longitude": 79.1378}, {"name": "Kumbakonam", "latitude": 10.9602, "longitude": 79.3845}]},
+        {"name": "Theni", "latitude": 10.0104, "longitude": 77.4768, "towns": [{"name": "Theni", "latitude": 10.0104, "longitude": 77.4768}]},
+        {"name": "Thoothukudi", "latitude": 8.7642, "longitude": 78.1348, "towns": [{"name": "Thoothukudi", "latitude": 8.7642, "longitude": 78.1348}, {"name": "Tiruchendur", "latitude": 8.4973, "longitude": 78.1198}]},
+        {"name": "Tiruchirappalli", "latitude": 10.7905, "longitude": 78.7047, "towns": [{"name": "Tiruchirappalli", "latitude": 10.7905, "longitude": 78.7047}]},
+        {"name": "Tirunelveli", "latitude": 8.7139, "longitude": 77.7567, "towns": [{"name": "Tirunelveli", "latitude": 8.7139, "longitude": 77.7567}]},
+        {"name": "Tirupathur", "latitude": 12.4950, "longitude": 78.5670, "towns": [{"name": "Tirupathur", "latitude": 12.4950, "longitude": 78.5670}]},
+        {"name": "Tiruppur", "latitude": 11.1085, "longitude": 77.3411, "towns": [{"name": "Tiruppur", "latitude": 11.1085, "longitude": 77.3411}]},
+        {"name": "Tiruvallur", "latitude": 13.1437, "longitude": 79.9089, "towns": [{"name": "Tiruvallur", "latitude": 13.1437, "longitude": 79.9089}, {"name": "Avadi", "latitude": 13.1147, "longitude": 80.1098}]},
+        {"name": "Tiruvannamalai", "latitude": 12.2253, "longitude": 79.0747, "towns": [{"name": "Tiruvannamalai", "latitude": 12.2253, "longitude": 79.0747}]},
+        {"name": "Tiruvarur", "latitude": 10.7727, "longitude": 79.6368, "towns": [{"name": "Tiruvarur", "latitude": 10.7727, "longitude": 79.6368}]},
+        {"name": "Vellore", "latitude": 12.9165, "longitude": 79.1325, "towns": [{"name": "Vellore", "latitude": 12.9165, "longitude": 79.1325}]},
+        {"name": "Viluppuram", "latitude": 11.9401, "longitude": 79.4861, "towns": [{"name": "Viluppuram", "latitude": 11.9401, "longitude": 79.4861}]},
+        {"name": "Virudhunagar", "latitude": 9.5680, "longitude": 77.9624, "towns": [{"name": "Virudhunagar", "latitude": 9.5680, "longitude": 77.9624}, {"name": "Sivakasi", "latitude": 9.4533, "longitude": 77.7975}]}
+      ]
+    }
+  ]
+}

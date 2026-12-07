@@ -1,0 +1,401 @@
+text,label
+The washer will not dran. It happens at the end of the cycle.,not_draining
+The washer will not drain. I noticed it on today's load.,not_draining
+The washer will not drain. The clothes are left in the water.,not_draining
+The washer will not drain. It has happened on several washes.,not_draining
+The washer will not drain. I can hear the cycle finish but the tub stays full.,not_draining
+Water stays in the drum after the wash. It happens at the end of the cycle.,not_draining
+Water stays in the drum after the wash. I noticed it on today's load.,not_draining
+Water stays in the drum after the wash. The clothes are left in the water.,not_draining
+Water stays in the drum after the wash. It has happened on several washes.,not_draining
+Water stays in the drum after the wash. I can hear the cycle finish but the tub stays full.,not_draining
+The washing machine leaves water inside. It happens at the end of the cycle.,not_draining
+The washing machine leaves water inside. I noticed it on today's load.,not_draining
+The washing machine leaves water inside. The clothes are left in the water.,not_draining
+The washing machine leaves water inside. It has happened on several washes.,not_draining
+The washing machine leaves water inside. I can hear the cycle finish but the tub stays full.,not_draining
+The drain cycle never empties the tub. It happens at the end of the cycle.,not_draining
+The drain cycle never empties the tub. I noticed it on today's load.,not_draining
+The drain cycle never empties the tub. The clothes are left in the water.,not_draining
+The drain cycle never empties the tub. It has happened on several washes.,not_draining
+The drain cycle never empties the tub. I can hear the cycle finish but the tub stays full.,not_draining
+My laundry is sitting in soapy water. It happens at the end of the cycle.,not_draining
+My laundry is sitting in soapy water. I noticed it on today's load.,not_draining
+My laundry is sitting in soapy water. The clothes are left in the water.,not_draining
+My laundry is sitting in soapy water. It has happened on several washes.,not_draining
+My laundry is sitting in soapy water. I can hear the cycle finish but the tub stays full.,not_draining
+The machine stops with a full drum. It happens at the end of the cycle.,not_draining
+The machine stops with a full drum. I noticed it on today's load.,not_draining
+The machine stops with a full drum. The clothes are left in the water.,not_draining
+The machine stops with a full drum. It has happened on several washes.,not_draining
+The machine stops with a full drum. I can hear the cycle finish but the tub stays full.,not_draining
+It is not pumping the used water out. It happens at the end of the cycle.,not_draining
+It is not pumping the used water out. I noticed it on today's load.,not_draining
+It is not pumping the used water out. The clothes are left in the water.,not_draining
+It is not pumping the used water out. It has happened on several washes.,not_draining
+It is not pumping the used water out. I can hear the cycle finish but the tub stays full.,not_draining
+The washer takes forever to empty. It happens at the end of the cycle.,not_draining
+The washer takes forever to empty. I noticed it on today's load.,not_draining
+The washer takes forever to empty. The clothes are left in the water.,not_draining
+The washer takes forever to empty. It has happened on several washes.,not_draining
+The washer takes forever to empty. I can hear the cycle finish but the tub stays full.,not_draining
+There is standing water after the cycle. It happens at the end of the cycle.,not_draining
+There is standing water after the cycle. I noticed it on today's load.,not_draining
+There is standing water after the cycle. The clothes are left in the water.,not_draining
+There is standing water after the cycle. It has happened on several washes.,not_draining
+There is standing water after the cycle. I can hear the cycle finish but the tub stays full.,not_draining
+The clothes come out soaking because the water remains. It happens at the end of the cycle.,not_draining
+The clothes come out soaking because the water remains. I noticed it on today's load.,not_draining
+The clothes come out soaking because the water remains. The clothes are left in the water.,not_draining
+The clothes come out soaking because the water remains. It has happened on several washes.,not_draining
+The clothes come out soaking because the water remains. I can hear the cycle finish but the tub stays full.,not_draining
+The washer will not spin. This happens at the end of the wash.,not_spinning
+The washer will not spin. It has happened more than once.,not_spinning
+The washer will not spin. The load comes out much wetter than usual.,not_spinning
+The washer will not spin. The other parts of the cycle seem normal.,not_spinning
+The washer will not spin. I noticed this with a regular sized load.,not_spinning
+The spin cycle does not turn the drum. This happens at the end of the wash.,not_spinning
+The spin cycle does not turn the drum. It has happened more than once.,not_spinning
+The spin cycle does not turn the drum. The load comes out much wetter than usual.,not_spinning
+The spin cycle does not turn the drum. The other parts of the cycle seem normal.,not_spinning
+The spin cycle does not turn the drum. I noticed this with a regular sized load.,not_spinning
+My clothes are still dripping wet at the end. This happens at the end of the wash.,not_spinning
+My clothes are still dripping wet at the end. It has happened more than once.,not_spinning
+My clothes are still dripping wet at the end. The load comes out much wetter than usual.,not_spinning
+My clothes are still dripping wet at the end. The other parts of the cycle seem normal.,not_spinning
+My clothes are still dripping wet at the end. I noticed this with a regular sized load.,not_spinning
+The drum fills but never reaches spin speed. This happens at the end of the wash.,not_spinning
+The drum fills but never reaches spin speed. It has happened more than once.,not_spinning
+The drum fills but never reaches spin speed. The load comes out much wetter than usual.,not_spinning
+The drum fills but never reaches spin speed. The other parts of the cycle seem normal.,not_spinning
+The drum fills but never reaches spin speed. I noticed this with a regular sized load.,not_spinning
+The washing machine skips the spin part. This happens at the end of the wash.,not_spinning
+The washing machine skips the spin part. It has happened more than once.,not_spinning
+The washing machine skips the spin part. The load comes out much wetter than usual.,not_spinning
+The washing machine skips the spin part. The other parts of the cycle seem normal.,not_spinning
+The washing machine skips the spin part. I noticed this with a regular sized load.,not_spinning
+It washes but leaves the load unspun. This happens at the end of the wash.,not_spinning
+It washes but leaves the load unspun. It has happened more than once.,not_spinning
+It washes but leaves the load unspun. The load comes out much wetter than usual.,not_spinning
+It washes but leaves the load unspun. The other parts of the cycle seem normal.,not_spinning
+It washes but leaves the load unspun. I noticed this with a regular sized load.,not_spinning
+The drum turns slowly instead of spinning. This happens at the end of the wash.,not_spinning
+The drum turns slowly instead of spinning. It has happened more than once.,not_spinning
+The drum turns slowly instead of spinning. The load comes out much wetter than usual.,not_spinning
+The drum turns slowly instead of spinning. The other parts of the cycle seem normal.,not_spinning
+The drum turns slowly instead of spinning. I noticed this with a regular sized load.,not_spinning
+The final spin does not start. This happens at the end of the wash.,not_spinning
+The final spin does not start. It has happened more than once.,not_spinning
+The final spin does not start. The load comes out much wetter than usual.,not_spinning
+The final spin does not start. The other parts of the cycle seem normal.,not_spinning
+The final spin does not start. I noticed this with a regular sized load.,not_spinning
+The laundry is heavy with water after the cycle. This happens at the end of the wash.,not_spinning
+The laundry is heavy with water after the cycle. It has happened more than once.,not_spinning
+The laundry is heavy with water after the cycle. The load comes out much wetter than usual.,not_spinning
+The laundry is heavy with water after the cycle. The other parts of the cycle seem normal.,not_spinning
+The laundry is heavy with water after the cycle. I noticed this with a regular sized load.,not_spinning
+The washer stops before spinning the clothes. This happens at the end of the wash.,not_spinning
+The washer stops before spinning the clothes. It has happened more than once.,not_spinning
+The washer stops before spinning the clothes. The load comes out much wetter than usual.,not_spinning
+The washer stops before spinning the clothes. The other parts of the cycle seem normal.,not_spinning
+The washer stops before spinnding the clothes. I noticed this with a regular sized load.,not_spinning
+The washer makes a loud banging noize. I first noticed it during the last cycle.,loud_noise
+The washer makes a loud banging noise. The sound is louder than it used to be.,loud_noise
+The washer makes a loud banging noise. It happens while the drum is moving.,loud_noise
+The washer makes a loud banging noise. The noise comes and goes through the wash.,loud_noise
+The washer makes a loud banging noise. I stopped the cycle because it sounded unusual.,loud_noise
+A grinding sound comes from the machine. I first noticed it during the last cycle.,loud_noise
+A grinding sound comes from the machine. The sound is louder than it used to be.,loud_noise
+A grinding sound comes from the machine. It happens while the drum is moving.,loud_noise
+A grinding sound comes from the machine. The noise comes and goes through the wash.,loud_noise
+A grinding sound comes from the machine. I stopped the cycle because it sounded unusual.,loud_noise
+The washing machine squeals during a cycle. I first noticed it during the last cycle.,loud_noise
+The washing machine squeals during a cycle. The sound is louder than it used to be.,loud_noise
+The washing machine squeals during a cycle. It happens while the drum is moving.,loud_noise
+The washing machine squeals during a cycle. The noise comes and goes through the wash.,loud_noise
+The washing machine squeals during a cycle. I stopped the cycle because it sounded unusual.,loud_noise
+There is a loud rattling from the drum. I first noticed it during the last cycle.,loud_noise
+There is a loud rattling from the drum. The sound is louder than it used to be.,loud_noise
+There is a loud rattling from the drum. It happens while the drum is moving.,loud_noise
+There is a loud rattling from the drum. The noise comes and goes through the wash.,loud_noise
+There is a loud rattling from the drum. I stopped the cycle because it sounded unusual.,loud_noise
+My washer suddenly sounds much noisier. I first noticed it during the last cycle.,loud_noise
+My washer suddenly sounds much noisier. The sound is louder than it used to be.,loud_noise
+My washer suddenly sounds much noisier. It happens while the drum is moving.,loud_noise
+My washer suddenly sounds much noisier. The noise comes and goes through the wash.,loud_noise
+My washer suddenly sounds much noisier. I stopped the cycle because it sounded unusual.,loud_noise
+A harsh clunk repeats while it washes. I first noticed it during the last cycle.,loud_noise
+A harsh clunk repeats while it washes. The sound is louder than it used to be.,loud_noise
+A harsh clunk repeats while it washes. It happens while the drum is moving.,loud_noise
+A harsh clunk repeats while it washes. The noize comes and goes through the wash.,loud_noise
+A harsh clunk repeats while it washes. I stopped the cycle because it sounded unusual.,loud_noise
+The appliance makes a high pitched whine. I first noticed it during the last cycle.,loud_noise
+The appliance makes a high pitched whine. The sound is louder than it used to be.,loud_noise
+The appliance makes a high pitched whine. It happens while the drum is moving.,loud_noise
+The appliance makes a high pitched whine. The noise comes and goes through the wash.,loud_noise
+The appliance makes a high pitched whine. I stopped the cycle because it sounded unusual.,loud_noise
+The machine is humming loudly and unevenly. I first noticed it during the last cycle.,loud_noise
+The machine is humming loudly and unevenly. The sound is louder than it used to be.,loud_noise
+The machine is humming loudly and unevenly. It happens while the drum is moving.,loud_noise
+The machine is humming loudly and unevenly. The noise comes and goes through the wash.,loud_noise
+The machine is humming loudly and unevenly. I stopped the cycle because it sounded unusual.,loud_noise
+I hear a scraping noise when the drum turns. I first noticed it during the last cycle.,loud_noise
+I hear a scraping noise when the drum turns. The sound is louder than it used to be.,loud_noise
+I hear a scraping noize when the drum turns. It happens while the drum is moving.,loud_noise
+I hear a scraping noise when the drum turns. The noise comes and goes through the wash.,loud_noise
+I hear a scraping noise when the drum turns. I stopped the cycle because it sounded unusual.,loud_noise
+The washer makes a strange thumping sound. I first noticed it during the last cycle.,loud_noise
+The washer makes a strange thumping sound. The sound is louder than it used to be.,loud_noise
+The washer makes a strange thumping sound. It happens while the drum is moving.,loud_noise
+The washer makes a strange thumping sound. The noise comes and goes through the wash.,loud_noise
+The washer makes a strange thumping sound. I stopped the cycle because it sounded unusual.,loud_noise
+Water is leeking onto the floor. I noticed it during the last wash.,water_leak
+Water is leaking onto the floor. The leak happens while the machine is running.,water_leak
+Water is leaking onto the floor. It has happened more than once.,water_leak
+Water is leaking onto the floor. The water is visible outside the appliance.,water_leak
+Water is leaking onto the floor. I am concerned about the wet floor.,water_leak
+A puddle appears beside the washer. I noticed it during the last wash.,water_leak
+A puddle appears beside the washer. The leak happens while the machine is running.,water_leak
+A puddle appears beside the washer. It has happened more than once.,water_leak
+A puddle appears beside the washer. The water is visible outside the appliance.,water_leak
+A puddle appears beside the washer. I am concerned about the wet floor.,water_leak
+The machine drips water during a wash. I noticed it during the last wash.,water_leak
+The machine drips water during a wash. The leak happens while the machine is running.,water_leak
+The machine drips water during a wash. It has happened more than once.,water_leak
+The machine drips water during a wash. The water is visible outside the appliance.,water_leak
+The machine drips water during a wash. I am concerned about the wet floor.,water_leak
+There is a leak near the washing machine. I noticed it during the last wash.,water_leak
+There is a leak near the washing machine. The leak happens while the machine is running.,water_leak
+There is a leak near the washing machine. It has happened more than once.,water_leak
+There is a leak near the washing machine. The water is visible outside the appliance.,water_leak
+There is a leak near the washing machine. I am concerned about the wet floor.,water_leak
+Water runs out from under the appliance. I noticed it during the last wash.,water_leak
+Water runs out from under the appliance. The leak happens while the machine is running.,water_leak
+Water runs out from under the appliance. It has happened more than once.,water_leak
+Water runs out from under the appliance. The water is visible outside the appliance.,water_leak
+Water runs out from under the appliance. I am concerned about the wet floor.,water_leak
+The floor gets wet whenever the washer runs. I noticed it during the last wash.,water_leak
+The floor gets wet whenever the washer runs. The leak happens while the machine is running.,water_leak
+The floor gets wet whenever the washer runs. It has happened more than once.,water_leak
+The floor gets wet whenever the washer runs. The water is visible outside the appliance.,water_leak
+The floor gets wet whenever the washer runs. I am concerned about the wet floor.,water_leak
+I see drops coming from the washer. I noticed it during the last wash.,water_leak
+I see drops coming from the washer. The leak happens while the machine is running.,water_leak
+I see drops coming from the washer. It has happened more than once.,water_leak
+I see drops coming from the washer. The water is visible outside the appliance.,water_leak
+I see drops coming from the washer. I am concerned about the wet floor.,water_leak
+The laundry room has water around the machine. I noticed it during the last wash.,water_leak
+The laundry room has water around the machine. The leak happens while the machine is running.,water_leak
+The laundry room has water around the machine. It has happened more than once.,water_leak
+The laundry room has water around the machine. The water is visible outside the appliance.,water_leak
+The laundry room has water around the machine. I am concerned about the wet floor.,water_leak
+The washer is leaking from somewhere underneath. I noticed it during the last wash.,water_leak
+The washer is leaking from somewhere underneath. The leak happens while the machine is running.,water_leak
+The washer is leeking from somewhere underneath. It has happened more than once.,water_leak
+The washer is leaking from somewhere underneath. The water is visible outside the appliance.,water_leak
+The washer is leaking from somewhere underneath. I am concerned about the wet floor.,water_leak
+A small stream comes from the appliance. I noticed it during the last wash.,water_leak
+A small stream comes from the appliance. The leak happens while the machine is running.,water_leak
+A small stream comes from the appliance. It has happened more than once.,water_leak
+A small stream comes from the appliance. The water is visible outside the appliance.,water_leak
+A small stream comes from the appliance. I am concerned about the wet floor.,water_leak
+The washing machine will not start. This began when I tried today's load.,not_starting
+The washing machine will not start. The cycle does not get underway.,not_starting
+The washing machine will not start. I have tried selecting a different program.,not_starting
+The washing machine will not start. The washer stays still after I press start.,not_starting
+The washing machine will not start. It used to work normally before this.,not_starting
+I press start but nothing happens. This began when I tried today's load.,not_starting
+I press start but nothing happens. The cycle does not get underway.,not_starting
+I press start but nothing happens. I have tried selecting a different program.,not_starting
+I press start but nothing happens. The washer stays still after I press start.,not_starting
+I press start but nothing happens. It used to work normally before this.,not_starting
+The washer does not turn on for a cycle. This began when I tried today's load.,not_starting
+The washer does not turn on for a cycle. The cycle does not get underway.,not_starting
+The washer does not turn on for a cycle. I have tried selecting a different program.,not_starting
+The washer does not turn on for a cycle. The washer stays still after I press start.,not_starting
+The washer does not turn on for a cycle. It used to work normally before this.,not_starting
+The machine stays idle after I press the button. This began when I tried today's load.,not_starting
+The machine stays idle after I press the button. The cycle does not get underway.,not_starting
+The machine stays idle after I press the button. I have tried selecting a different program.,not_starting
+The machine stays idle after I press the button. The washer stays still after I press start.,not_starting
+The machine stays idle after I press the button. It used to work normally before this.,not_starting
+No wash begins when I select a program. This began when I tried today's load.,not_starting
+No wash begins when I select a program. The cycle does not get underway.,not_starting
+No wash begins when I select a program. I have tried selecting a different program.,not_starting
+No wash begins when I select a program. The washer stays still after I press start.,not_starting
+No wash begins when I select a program. It used to work normally before this.,not_starting
+The start button seems to do nothing. This began when I tried today's load.,not_starting
+The start button seems to do nothing. The cycle does not get underway.,not_starting
+The start button seems to do nothing. I have tried selecting a different program.,not_starting
+The start button seems to do nothing. The washer stays still after I press start.,not_starting
+The start button seems to do nothing. It used to work normally before this.,not_starting
+My washer refuses to begin the cycle. This began when I tried today's load.,not_starting
+My washer refuses to begin the cycle. The cycle does not get underway.,not_starting
+My washer refuses to begin the cycle. I have tried selecting a different program.,not_starting
+My washer refuses to begin the cycle. The washer stays still after I press start.,not_starting
+My washer refuses to begin the cycle. It used to work normally before this.,not_starting
+The display is on but the wash will not start. This began when I tried today's load.,not_starting
+The display is on but the wash will not start. The cycle does not get underway.,not_starting
+The display is on but the wash will not start. I have tried selecting a different program.,not_starting
+The display is on but the wash will not start. The washer stays still after I press start.,not_starting
+The display is on but the wash will not start. It used to work normally before this.,not_starting
+The appliance will not run when I try to start it. This began when I tried today's load.,not_starting
+The appliance will not run when I try to start it. The cycle does not get underway.,not_starting
+The appliance will not run when I try to start it. I have tried selecting a different program.,not_starting
+The appliance will not run when I try to start it. The washer stays still after I press start.,not_starting
+The appliance will not run when I try to start it. It used to work normally before this.,not_starting
+Nothing happens after choosing a wash setting. This began when I tried today's load.,not_starting
+Nothing happens after choosing a wash setting. The cycle does not get underway.,not_starting
+Nothing happens after choosing a wash setting. I have tried selecting a different program.,not_starting
+Nothing happens after choosing a wash setting. The washer stays still after I press start.,not_starting
+Nothing happens after choosing a wash setting. It used to work normally before this.,not_starting
+The washer is not filing with water. This happens near the start of the wash.,not_filling
+The washer is not filling with water. The problem has happened on several cycles.,not_filling
+The washer is not filling with water. The drum is still mostly dry after a few minutes.,not_filling
+The washer is not filling with water. I noticed it with a normal load of clothes.,not_filling
+The washer is not filling with water. The cycle waits but water does not come in.,not_filling
+No water enters the drum at the start. This happens near the start of the wash.,not_filling
+No water enters the drum at the start. The problem has happened on several cycles.,not_filling
+No water enters the drum at the start. The drum is still mostly dry after a few minutes.,not_filling
+No water enters the drum at the start. I noticed it with a normal load of clothes.,not_filling
+No water enters the drum at the start. The cycle waits but water does not come in.,not_filling
+The washing machine stays empty during the wash. This happens near the start of the wash.,not_filling
+The washing machine stays empty during the wash. The problem has happened on several cycles.,not_filling
+The washing machine stays empty during the wash. The drum is still mostly dry after a few minutes.,not_filling
+The washing machine stays empty during the wash. I noticed it with a normal load of clothes.,not_filling
+The washing machine stays empty during the wash. The cycle waits but water does not come in.,not_filling
+It starts but the tub never fills. This happens near the start of the wash.,not_filling
+It starts but the tub never fills. The problem has happened on several cycles.,not_filling
+It starts but the tub never fills. The drum is still mostly dry after a few minutes.,not_filling
+It starts but the tub never fills. I noticed it with a normal load of clothes.,not_filling
+It starts but the tub never fills. The cycle waits but water does not come in.,not_filling
+The machine is not taking in any water. This happens near the start of the wash.,not_filling
+The machine is not taking in any water. The problem has happened on several cycles.,not_filling
+The machine is not taking in any water. The drum is still mostly dry after a few minutes.,not_filling
+The machine is not taking in any water. I noticed it with a normal load of clothes.,not_filling
+The machine is not taking in any water. The cycle waits but water does not come in.,not_filling
+The water level remains low throughout the cycle. This happens near the start of the wash.,not_filling
+The water level remains low throughout the cycle. The problem has happened on several cycles.,not_filling
+The water level remains low throughout the cycle. The drum is still mostly dry after a few minutes.,not_filling
+The water level remains low throughout the cycle. I noticed it with a normal load of clothes.,not_filling
+The water level remains low throughout the cycle. The cycle waits but water does not come in.,not_filling
+The washer pauses while waiting for water. This happens near the start of the wash.,not_filling
+The washer pauses while waiting for water. The problem has happened on several cycles.,not_filling
+The washer pauses while waiting for water. The drum is still mostly dry after a few minutes.,not_filling
+The washer pauses while waiting for water. I noticed it with a normal load of clothes.,not_filling
+The washer pauses while waiting for water. The cycle waits but water does not come in.,not_filling
+Only a little water comes into the appliance. This happens near the start of the wash.,not_filling
+Only a little water comes into the appliance. The problem has happened on several cycles.,not_filling
+Only a little water comes into the appliance. The drum is still mostly dry after a few minutes.,not_filling
+Only a little water comes into the appliance. I noticed it with a normal load of clothes.,not_filling
+Only a little water comes into the appliance. The cycle waits but water does not come in.,not_filling
+The drum does not get enough water to wash. This happens near the start of the wash.,not_filling
+The drum does not get enough water to wash. The problem has happened on several cycles.,not_filling
+The drum does not get enough water to wash. The drum is still mostly dry after a few minutes.,not_filling
+The drum does not get enough water to wash. I noticed it with a normal load of clothes.,not_filling
+The drum does not get enough water to wash. The cycle waits but water does not come in.,not_filling
+My machine begins a cycle without filling up. This happens near the start of the wash.,not_filling
+My machine begins a cycle without filling up. The problem has happened on several cycles.,not_filling
+My machine begins a cycle without filling up. The drum is still mostly dry after a few minutes.,not_filling
+My machine begins a cycle without filling up. I noticed it with a normal load of clothes.,not_filling
+My machine begins a cycle without filing up. The cycle waits but water does not come in.,not_filling
+The washer door will not lock. This happens when I try to begin a wash.,door_lock_issue
+The washer door will not lock. The door does not behave as it usually does.,door_lock_issue
+The washer door will not lock. I do not want to force it open.,door_lock_issue
+The washer door will not lock. The issue has happened on several cycles.,door_lock_issue
+The washer door will not lock. I noticed the problem after the last wash.,door_lock_issue
+The door latch does not engage. This happens when I try to begin a wash.,door_lock_issue
+The door latch does not engage. The door does not behave as it usually does.,door_lock_issue
+The door latch does not engage. I do not want to force it open.,door_lock_issue
+The door latch does not engage. The issue has happened on several cycles.,door_lock_issue
+The door latch does not engage. I noticed the problem after the last wash.,door_lock_issue
+The washing machine says the door is open. This happens when I try to begin a wash.,door_lock_issue
+The washing machine says the door is open. The door does not behave as it usually does.,door_lock_issue
+The washing machine says the door is open. I do not want to force it open.,door_lock_issue
+The washing machine says the door is open. The issue has happened on several cycles.,door_lock_issue
+The washing machine says the door is open. I noticed the problem after the last wash.,door_lock_issue
+The door will not unlock after the cycle. This happens when I try to begin a wash.,door_lock_issue
+The door will not unlock after the cycle. The door does not behave as it usually does.,door_lock_issue
+The door will not unlock after the cycle. I do not want to force it open.,door_lock_issue
+The door will not unlock after the cycle. The issue has happened on several cycles.,door_lock_issue
+The door will not unlock after the cycle. I noticed the problem after the last wash.,door_lock_issue
+I cannot open the washer door when it finishes. This happens when I try to begin a wash.,door_lock_issue
+I cannot open the washer door when it finishes. The door does not behave as it usually does.,door_lock_issue
+I cannot open the washer door when it finishes. I do not want to force it open.,door_lock_issue
+I cannot open the washer door when it finishes. The issue has happened on several cycles.,door_lock_issue
+I cannot open the washer door when it finishes. I noticed the problem after the last wash.,door_lock_issue
+The latch keeps clicking without locking. This happens when I try to begin a wash.,door_lock_issue
+The latch keeps clicking without locking. The door does not behave as it usually does.,door_lock_issue
+The latch keeps clicking without locking. I do not want to force it open.,door_lock_issue
+The latch keeps clicking without lockng. The issue has happened on several cycles.,door_lock_issue
+The latch keeps clicking without locking. I noticed the problem after the last wash.,door_lock_issue
+The machine refuses to run because of the door. This happens when I try to begin a wash.,door_lock_issue
+The machine refuses to run because of the door. The door does not behave as it usually does.,door_lock_issue
+The machine refuses to run because of the door. I do not want to force it open.,door_lock_issue
+The machine refuses to run because of the door. The issue has happened on several cycles.,door_lock_issue
+The machine refuses to run because of the door. I noticed the problem after the last wash.,door_lock_issue
+The washer door stays stuck shut. This happens when I try to begin a wash.,door_lock_issue
+The washer door stays stuck shut. The door does not behave as it usually does.,door_lock_issue
+The washer door stays stuck shut. I do not want to force it open.,door_lock_issue
+The washer door stays stuck shut. The issue has happened on several cycles.,door_lock_issue
+The washer door stays stuck shut. I noticed the problem after the last wash.,door_lock_issue
+The door lock light keeps flashing. This happens when I try to begin a wash.,door_lock_issue
+The door lock light keeps flashing. The door does not behave as it usually does.,door_lock_issue
+The door lock light keeps flashing. I do not want to force it open.,door_lock_issue
+The door lock light keeps flashing. The issue has happened on several cycles.,door_lock_issue
+The door lock light keeps flashing. I noticed the problem after the last wash.,door_lock_issue
+The appliance cannot detect that its door is closed. This happens when I try to begin a wash.,door_lock_issue
+The appliance cannot detect that its door is closed. The door does not behave as it usually does.,door_lock_issue
+The appliance cannot detect that its door is closed. I do not want to force it open.,door_lock_issue
+The appliance cannot detect that its door is closed. The issue has happened on several cycles.,door_lock_issue
+The appliance cannot detect that its door is closed. I noticed the problem after the last wash.,door_lock_issue
+The washer shakes strongly during a spin. It is most noticeable during the spin cycle.,vibration
+The washer shakes strongly during a spin. I noticed it on a normal load of laundry.,vibration
+The washer shakes strongly during a spin. The floor feels unsteady near the appliance.,vibration
+The washer shakes strongly during a spin. This has happened more than once.,vibration
+The washer shakes strongly during a spin. The shaking is stronger than before.,vibration
+The machine vibrates and moves across the floor. It is most noticeable during the spin cycle.,vibration
+The machine vibrates and moves across the floor. I noticed it on a normal load of laundry.,vibration
+The machine viberates and moves across the floor. The floor feels unsteady near the appliance.,vibration
+The machine vibrates and moves across the floor. This has happened more than once.,vibration
+The machine vibrates and moves across the floor. The shaking is stronger than before.,vibration
+The washing machine wobbles when it runs. It is most noticeable during the spin cycle.,vibration
+The washing machine wobbles when it runs. I noticed it on a normal load of laundry.,vibration
+The washing machine wobbles when it runs. The floor feels unsteady near the appliance.,vibration
+The washing machine wobbles when it runs. This has happened more than once.,vibration
+The washing machine wobbles when it runs. The shaking is stronger than before.,vibration
+The appliance rocks from side to side. It is most noticeable during the spin cycle.,vibration
+The appliance rocks from side to side. I noticed it on a normal load of laundry.,vibration
+The appliance rocks from side to side. The floor feels unsteady near the appliance.,vibration
+The appliance rocks from side to side. This has happened more than once.,vibration
+The appliance rocks from side to side. The shaking is stronger than before.,vibration
+The washer shakes more than it used to. It is most noticeable during the spin cycle.,vibration
+The washer shakes more than it used to. I noticed it on a normal load of laundry.,vibration
+The washer shakes more than it used to. The floor feels unsteady near the appliance.,vibration
+The washer shakes more than it used to. This has happened more than once.,vibration
+The washer shakes more than it used to. The shaking is stronger than before.,vibration
+The floor vibrates when the drum turns. It is most noticeable during the spin cycle.,vibration
+The floor vibrates when the drum turns. I noticed it on a normal load of laundry.,vibration
+The floor vibrates when the drum turns. The floor feels unsteady near the appliance.,vibration
+The floor viberates when the drum turns. This has happened more than once.,vibration
+The floor vibrates when the drum turns. The shaking is stronger than before.,vibration
+The machine is unsteady during the cycle. It is most noticeable during the spin cycle.,vibration
+The machine is unsteady during the cycle. I noticed it on a normal load of laundry.,vibration
+The machine is unsteady during the cycle. The floor feels unsteady near the appliance.,vibration
+The machine is unsteady during the cycle. This has happened more than once.,vibration
+The machine is unsteady during the cycle. The shaking is stronger than before.,vibration
+There is a lot of shaking when it spins. It is most noticeable during the spin cycle.,vibration
+There is a lot of shaking when it spins. I noticed it on a normal load of laundry.,vibration
+There is a lot of shaking when it spins. The floor feels unsteady near the appliance.,vibration
+There is a lot of shaking when it spins. This has happened more than once.,vibration
+There is a lot of shaking when it spins. The shaking is stronger than before.,vibration
+The washer rattles against nearby cabinets. It is most noticeable during the spin cycle.,vibration
+The washer rattles against nearby cabinets. I noticed it on a normal load of laundry.,vibration
+The washer rattles against nearby cabinets. The floor feels unsteady near the appliance.,vibration
+The washer rattles against nearby cabinets. This has happened more than once.,vibration
+The washer rattles against nearby cabinets. The shaking is stronger than before.,vibration
+The appliance vibrates enough to make items nearby move. It is most noticeable during the spin cycle.,vibration
+The appliance vibrates enough to make items nearby move. I noticed it on a normal load of laundry.,vibration
+The appliance vibrates enough to make items nearby move. The floor feels unsteady near the appliance.,vibration
+The appliance vibrates enough to make items nearby move. This has happened more than once.,vibration
+The appliance viberates enough to make items nearby move. The shaking is stronger than before.,vibration
